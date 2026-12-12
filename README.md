@@ -1,10 +1,8 @@
 # dotfiles
 
-Execute in order from top to bottom.
-
 ## Basic setup
 
-### macOS
+For macOS. Execute in order from top to bottom.
 
 ```sh
 # Command Line Tools for Xcode (needs interaction)
@@ -25,23 +23,6 @@ mise install
 
 # skhd
 skhd --install-service && skhd --start-service
-```
-
-### Linux
-
-```sh
-# dotfiles
-sh -c "$(curl -fsLS https://get.chezmoi.io)" -- init --apply rusconn
-
-# Homebrew
-/bin/bash -c "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/HEAD/install.sh)"
-eval "$(/home/linuxbrew/.linuxbrew/bin/brew shellenv)"
-brew bundle --global
-
-# (reboot shell)
-
-# mise
-mise install
 ```
 
 ## Rust setup
