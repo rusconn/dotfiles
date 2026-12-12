@@ -2,9 +2,8 @@
 activate_shims = false
 
 [tools]
-python = "latest"                 # aws-cliよりも上に置くことで優先する
+python = "latest"          # aws-cliよりも上に置くことで優先する
 antigravity-cli = "latest"
-"aqua:pgplex/pgschema" = "latest"
 aspire = "latest"
 aws-cli = "latest"
 aws-vault = "latest"
