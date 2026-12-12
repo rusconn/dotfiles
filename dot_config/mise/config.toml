@@ -6,7 +6,6 @@ python = "latest"          # aws-cliよりも上に置くことで優先する
 antigravity-cli = "latest"
 aspire = "latest"
 aws-cli = "latest"
-aws-vault = "latest"
 biome = "latest"
 deno = "latest"
 gcloud = "latest"
