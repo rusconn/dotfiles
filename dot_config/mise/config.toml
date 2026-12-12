@@ -2,18 +2,13 @@
 activate_shims = false
 
 [tools]
-python = "latest"          # aws-cliよりも上に置くことで優先する
-antigravity-cli = "latest"
+python = "latest"
 aspire = "latest"
-aws-cli = "latest"
 biome = "latest"
 deno = "latest"
-gcloud = "latest"
 go = "latest"
 golangci-lint = "latest"
 node = "latest"
-# npm版の理由: スタンドアロンバイナリにarm64が無いよう: https://github.com/firebase/firebase-tools/issues/11318
-"npm:firebase-tools" = "latest"
 pnpm = "latest"
 uv = "latest"
 wasmtime = "latest"
