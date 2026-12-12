@@ -4,10 +4,8 @@ activate_shims = false
 [tools]
 python = "latest"
 aspire = "latest"
-biome = "latest"
 deno = "latest"
 go = "latest"
-golangci-lint = "latest"
 node = "latest"
 pnpm = "latest"
 uv = "latest"
