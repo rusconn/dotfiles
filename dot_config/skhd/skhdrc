@@ -10,6 +10,6 @@ ralt - l : open /Applications/LoopNest.app
 ralt - m : open /Applications/Muse.app
 ralt - z : open /Applications/Zed.app
 
-ralt - s : open {{ .chezmoi.homeDir }}/Applications/Brave\ Browser\ Apps.localized/Cosense.app
-ralt - p : open {{ .chezmoi.homeDir }}/Applications/Brave\ Browser\ Apps.localized/PLaMo翻訳.app
-ralt - x : open {{ .chezmoi.homeDir }}/Applications/Brave\ Browser\ Apps.localized/X.app
+ralt - s : open ~/Applications/Brave\ Browser\ Apps.localized/Cosense.app
+ralt - p : open ~/Applications/Brave\ Browser\ Apps.localized/PLaMo翻訳.app
+ralt - x : open ~/Applications/Brave\ Browser\ Apps.localized/X.app
