@@ -3,7 +3,6 @@ activate_shims = false
 
 [tools]
 python = "latest"
-aspire = "latest"
 deno = "latest"
 go = "latest"
 node = "latest"
