@@ -36,6 +36,7 @@ cargo binstall -y --strategies crate-meta-data,compile --disable-telemetry \
   cargo-expand \
   cargo-license \
   cargo-msrv \
+  cargo-outdated \
   kondo \
   samply
 ```
